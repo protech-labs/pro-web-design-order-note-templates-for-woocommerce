@@ -2,7 +2,7 @@
 Contributors: prowebdeignuk, freemius
 Tags: woocommerce, order notes, templates, subscriptions, hpos
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
 Stable tag: 1.2.10
